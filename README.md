@@ -1,6 +1,8 @@
 # JavaProjects
 
-Interactive browser demos of small beginner programs, built with HTML, CSS and JavaScript. Each demo runs on its own page with no build step and no dependencies.
+Interactive browser versions of small Java programs I wrote while learning programming. The demos are built with HTML, CSS and JavaScript and recreate the original programs so you can try them without installing Java. Each demo runs on its own page with no build step and no dependencies.
+
+The original Java sources are not part of this repository.
 
 ## Demos
 
