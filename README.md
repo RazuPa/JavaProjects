@@ -1,94 +1,45 @@
-# Java Projects ☕
+# JavaProjects
 
-A collection of Java projects developed to practice and demonstrate programming concepts, problem solving, object-oriented programming, and data handling.
+Interactive browser demos of small beginner programs, built with HTML, CSS and JavaScript. Each demo runs on its own page with no build step and no dependencies.
 
-## Projects
+## Demos
 
----
+| Demo | Page |
+|---|---|
+| ATM Simulator | `projects/atm-simulator.html` |
+| Calculator | `projects/calculator.html` |
+| Dice Game | `projects/dice-game.html` |
+| EV Charging Time Calculator | `projects/electric-car-charging-time-calculator.html` |
+| Game Score System | `projects/game-score-system.html` |
+| Print Table Generator | `projects/print-table-generator.html` |
+| Profile Generator | `projects/profile-generator.html` |
+| RPG Battle Game | `projects/rpg-battle-game.html` |
 
-## 🎮 Game Score System
+## Run locally
 
-### Description
-A Java-based score management system designed to handle player data, calculate scores, and display rankings.
+Open `index.html` in a browser. Everything is static, so any file server works too:
 
-The project focuses on managing dynamic user input and processing data to create a simple game-like ranking system.
+```bash
+python3 -m http.server 8000
+# then visit http://localhost:8000
+```
 
-### Features
-- Create and manage players
-- Add and update scores
-- Calculate rankings
-- Display player statistics
-- Handle user input dynamically
+## Structure
 
-### Concepts Practiced
-- Object-Oriented Programming (OOP)
-- Classes and Objects
-- Methods
-- Data structures
-- Input validation
-- Sorting algorithms
+```
+index.html      landing page with links to all demos
+main.css        shared styles
+projects/       one self-contained HTML page per demo
+```
 
-### Technologies
-- Java
-- Java Standard Library
+## What it practices
 
----
+Program logic, user input and validation, arrays and loops, and keeping state in a small interactive page.
 
-## 📊 Print Table Generator
+## License
 
-### Description
-A Java application that generates formatted tables based on user input.
+MIT, see [LICENSE](LICENSE).
 
-The project focuses on arrays, loops, and structured data processing.
+## Author
 
-### Features
-- User-defined table size
-- Dynamic table generation
-- Formatted console output
-- Data organization using arrays
-
-### Concepts Practiced
-- Arrays
-- Loops
-- Conditional statements
-- Methods
-- Console interaction
-
-### Technologies
-- Java
-- Arrays
-- Scanner input
-
----
-
-# Learning Goals
-
-Through these projects, I have developed experience with:
-
-- Writing structured Java programs
-- Designing reusable code
-- Working with user input
-- Managing and processing data
-- Debugging and improving program logic
-- Understanding fundamental software development principles
-
----
-
-# Future Improvements
-
-Possible future updates:
-
-- Add graphical user interfaces (GUI)
-- Improve data persistence using files/databases
-- Add automated testing
-- Improve user experience
-- Refactor code following advanced Java practices
-
----
-
-# Author
-
-**Razmus Pålsson**
-
-Computer Science / IT Student  
-Interested in Software Development, Web Development and Game Development
+Razmus Pålsson, IT security and software testing student at Dalarna University.
